@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://getnordiclinks.com/download",
   "file": "https://github.com/tejulseth-svg/Nordiclinks-web/releases/latest/download/NordicLinks-Setup.exe",
-  "sha256": "00BB6CBE0A3D9AE862CB7AA7C449CD50EF90771795C351609A87D2856E5B2F3E",
-  "size_mb": 980,
-  "notes": "Nordic Links 1.0: your voice caddie for GSPro. Works on 1080p, 1440p and 4K screens. Spoken drop menu for water, penalty areas and out of bounds. Voice aiming with a safety check for big turns, \"Caddie, I'm done\" to throw the club, player nicknames, a printable command list and a one-page problem report with screenshot. License key: one key works on 2 PCs."
+  "sha256": "BFCD17E812A58B4EE0E08FF44F89D8BED7FA1B3FFF73D45025A104173335F1B7",
+  "size_mb": 982,
+  "notes": "Nordic Links 1.0.1: side aiming no longer asks \"how far\" when it can't read the aim marker; the caddie re-checks who is up before a club or distance command and greets the right player; it reopens the microphone by itself if it stops delivering sound; the spoken drop menu understands \"drop zone\"; it tells you when it can't check the club it picked and asks who's playing instead of guessing the bag; \"Caddie, reset\" resets the aim; reading the bag from GSPro is more reliable and tells you what it could not read; the bag page shows carry in your chosen unit; it works with the GSPro minimap on the left or the right; golf centers with several bays can make each caddie answer only to its own name; voice commands and side aiming on the green are faster; and a new Settings switch turns anonymous error reports on or off (privacy policy: getnordiclinks.com/privacy). Your players, bags and settings are kept."
 }
