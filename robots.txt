@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getnordiclinks.com/sitemap.xml

@@ -3,7 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Nordic Links | Voice control & smart caddie for GSPro</title><meta name="description" content="Play GSPro hands-free with Nordic Links for Windows. Change clubs, aim and get club suggestions by voice. $49 plus tax, one license for two PCs."><style>
+<title>GSPro Voice Control &amp; Smart Caddie | Nordic Links</title>
+<meta name="description" content="Control GSPro by voice on Windows. Change clubs, aim and switch views. Get club suggestions based on distance, slope and lie. Watch the Nordic Links demo.">
+<link rel="canonical" href="https://getnordiclinks.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nordic Links">
+<meta property="og:title" content="GSPro Voice Control &amp; Smart Caddie | Nordic Links">
+<meta property="og:description" content="Control GSPro by voice on Windows. Change clubs, aim and switch views. Get club suggestions based on distance, slope and lie. Watch the Nordic Links demo.">
+<meta property="og:url" content="https://getnordiclinks.com/">
+<meta property="og:image" content="https://getnordiclinks.com/videos/poster.jpg">
+<meta property="og:image:alt" content="Nordic Links suggests a six iron in the GSPro simulator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://getnordiclinks.com/#software",
+  "name": "Nordic Links",
+  "url": "https://getnordiclinks.com/",
+  "description": "Voice control and smart club recommendations for GSPro golf simulators.",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "SportsApplication",
+  "image": "https://getnordiclinks.com/videos/poster.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": 49,
+    "priceCurrency": "USD",
+    "url": "https://getnordiclinks.com/#pricing"
+  },
+  "review": {
+    "@type": "Review",
+    "author": {
+      "@type": "Person",
+      "name": "Damon"
+    },
+    "reviewBody": "Great addition to Gspro.  Now I don't have to use keyboard or control box every shot!  Highly recommend",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 4,
+      "bestRating": 5
+    }
+  }
+}
+</script>
+
+<style>
 /* Nordic Links: slate ground, mint accent, expanded Archivo display over Manrope, contour lines */
 :root{
   --bg:#16232A; --panel:#1C2C34; --panel2:#213540; --line:#2F4651; --text:#EDEAE2; --muted:#B3C2C3; --soft:#9DB0B3;
@@ -220,13 +264,13 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
 </head>
 <body>
 
-<header><div class="wrap bar"><a class="logo" href="#top"><img src="logo.png" width="188" height="47" alt="Nordic Links Golf Solutions"></a><nav id="links"><a href="#demo">Demo</a><a href="#smart">Smart caddie</a><a href="#commands">Commands</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="https://getnordiclinks.com/download">Download ↓</a></nav>
+<header><div class="wrap bar"><a class="logo" href="#top"><img src="logo.png" width="188" height="47" alt="Nordic Links Golf Solutions"></a><nav id="links"><a href="#demo">Demo</a><a href="#smart">Smart caddie</a><a href="#commands">Commands</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="https://getnordiclinks.com/download/">Download ↓</a></nav>
 <a class="btn small" href="#pricing">Get Nordic Links ↗</a><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div></header>
 <main id="top">
 <div class="topB"><div class="wrap heroB">
 <div class="copyB"><div class="tagB"><i></i> Voice control for GSPro</div>
 <h1>Your caddie<br><span>is listening.</span></h1>
-<p>Call your club. Adjust your aim. Ask what to hit. Nordic Links reads your distance, slope and lie so you can stay in your stance.</p>
+<p>Control GSPro with your voice. Change clubs, adjust your aim or ask Nordic Links which club to hit based on distance, slope and lie.</p>
 <div class="actions"><a class="btn" href="https://buy.polar.sh/polar_cl_tOv2G7pVgz1JVO4NG0TfTL3oi1i0NRzKGLCJ22NIty0">Buy for $49 <b>↗</b></a><button class="film"><svg width="17" height="17" viewBox="0 0 20 20" fill="none"><path d="M4 2L17 10L4 18Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Watch the film</button></div>
 <small>One-time purchase + tax &nbsp; / &nbsp; 2 Windows PCs</small></div>
 <div class="sound"><canvas id="orb" aria-hidden="true"></canvas>
@@ -236,7 +280,7 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
 <div class="wrap" style="padding-bottom:clamp(56px,8vw,96px)" id="demo">
     <div class="sec-head" style="margin-bottom:24px">
       <div class="eyebrow">Interactive demo</div>
-      <h2>See it in GSPro.</h2>
+      <h2>Watch Nordic Links in GSPro.</h2>
     </div>
     <div class="player"><div class="screen"><div class="video" id="clipBox">
       <video id="clipVideo" controls playsinline preload="none"
@@ -249,7 +293,7 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
 <section id="smart">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">Smart caddie</div>
+        <div class="eyebrow">Smart caddie for GSPro</div>
         <h2>“Caddie, what club?”</h2>
         <p class="lead">Nordic Links reads the distance, slope and lie in GSPro, then suggests a club from the current player’s bag.</p>
       </div>
@@ -278,7 +322,7 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">Say “Caddie” …</div>
-        <h2>Use your own voice.</h2>
+        <h2>GSPro voice commands</h2>
         <p class="lead">Say “Caddie” followed by a command. Use the examples below to try a club change, adjust your aim or switch views.</p>
       </div>
       <div class="grid4">
@@ -335,7 +379,7 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
           <a class="btn" href="https://buy.polar.sh/polar_cl_tOv2G7pVgz1JVO4NG0TfTL3oi1i0NRzKGLCJ22NIty0" rel="noopener">Buy Nordic Links – $49</a>
           <p class="refundnote"><a href="https://getnordiclinks.com/refund">14-day refund policy</a></p>
         </div>
-        <div class="extra"><h3>Already have a license?</h3><p>Open “Access purchase” in your Polar receipt email to find your key. Enter it in the Windows setup guide.</p><a class="btn ghost" href="https://getnordiclinks.com/download">Download for Windows ↓</a><details><summary>Early access & beta licenses</summary>Early sign-ups with a 50% offer can use their email code at checkout. Beta testers keep their license for free.</details></div>
+        <div class="extra"><h3>Already have a license?</h3><p>Open “Access purchase” in your Polar receipt email to find your key. Enter it in the Windows setup guide.</p><a class="btn ghost" href="https://getnordiclinks.com/download/">Download for Windows ↓</a><details><summary>Early access & beta licenses</summary>Early sign-ups with a 50% offer can use their email code at checkout. Beta testers keep their license for free.</details></div>
       </div>
       <p class="buynote">Need help with your license? <a href="mailto:post@getnordiclinks.com">Contact Nordic Links</a></p>
     </div>
