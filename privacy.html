@@ -7,9 +7,6 @@
 <meta name="description" content="How Nordic Links handles your data: what stays on your PC, what leaves it, and your rights.">
 <link rel="canonical" href="https://getnordiclinks.com/privacy">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500;125,700;125,800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
 /* Nordic Links: slate ground, mint accent, expanded Archivo display over Manrope, contour lines */
 :root{
@@ -192,6 +189,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .legal strong{color:var(--text)}
 .legal a{color:var(--mint)}.legal a:hover{color:var(--mint-hi)}
 </style>
+<style>
+#nl-privacy [hidden],#nl-privacy[hidden]{display:none!important}
+#nl-privacy{font:15px/1.45 "Segoe UI",Arial,sans-serif;color:#f3f7fa}
+#nl-bar{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:14px 8px 24px}
+#nl-privacy button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-decoration:underline;min-height:40px}
+#nl-choice{position:fixed;bottom:14px;left:14px;width:min(430px,calc(100% - 28px));padding:20px;z-index:1000;background:#10171b;border:1px solid #405250;border-radius:16px;box-shadow:0 8px 36px #0008;max-height:65vh;overflow:auto;box-sizing:border-box}
+#nl-choice strong{font-size:18px}#nl-choice p{color:#d1dadf;font-size:14px;line-height:1.5;margin:10px 0 16px}#nl-choice a{color:#78ffb4;text-decoration:underline}
+#nl-choice>div{display:flex;gap:12px}#nl-choice>div button{flex:1;border:1px solid #56ed9d;color:#70ffae;text-decoration:none;border-radius:24px;font-weight:600;min-height:44px}
+#nl-choice>div button:hover{background:#163b2e}#nl-privacy #nl-close{position:absolute;top:7px;right:7px;width:42px;font-size:24px;text-decoration:none}
+@media(max-width:600px){#nl-choice{padding:15px}#nl-choice p{font-size:13px}}
+</style>
 </head>
 <body>
 <header>
@@ -207,7 +215,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <main id="top">
   <article class="wrap legal">
 <h1>Privacy Policy</h1>
-<p>Last updated: 1 December 2026 (version 1.1)</p>
+<p>Last updated: 14 December 2026 (version 1.2)</p>
 <p>Nordic Links is made by Nordic Links Julseth, org. no. 938 866 198, Malmefjordvegen 317, 6445 Malmefjorden, Norway ("we").
 Contact: <a href="mailto:post@getnordiclinks.com">post@getnordiclinks.com</a></p>
 <h2>The short version</h2>
@@ -230,13 +238,18 @@ Contact: <a href="mailto:post@getnordiclinks.com">post@getnordiclinks.com</a></p
 <p>Payments are handled by Polar Software, Inc., our merchant of record. Polar processes your name, email, country and payment details under its own privacy policy (<a href="https://polar.sh/legal/privacy">https://polar.sh/legal/privacy</a>). We see your email, country and order, and use them to deliver your license and support.</p>
 <h2>Email and beta sign-ups</h2>
 <p>If you email us or signed up for the beta, we keep your name, email and what you told us (e.g. launch monitor, country) to answer you and to tell you about Nordic Links. Ask us and we'll delete it.</p>
-<h2>Our website</h2>
-<p>getnordiclinks.com is hosted on GitHub Pages. GitHub may log your IP address for security. We use no cookies, no analytics and no ads.</p>
+<h2 id="website">Our website</h2>
+<p>getnordiclinks.com is hosted on GitHub Pages. GitHub may log your IP address for security. We do not show ads.</p>
+<p><strong>Optional analytics.</strong> If you accept, Nordic Links Julseth uses Google Analytics 4 on the home and download pages to understand visits, referring sites and how people use our demos, purchase links and downloads. A click does not tell us whether you completed a purchase. Declining does not limit the website or app.</p>
+<p>Google receives online identifiers, browser and device information, page visits, interactions and connection data, which may be used to derive approximate location. Our event tracking does not include review fields, license keys or microphone recordings. We disable Google signals and advertising consent.</p>
+<p>We rely on your consent. We remember your choice for 90 days in local storage (nl.analytics.v1). If you accept, first-party cookies (_ga and _ga_81X52SH9BM) distinguish browsers and sessions for up to 90 days. Use Cookie settings at the bottom of any page or choose Withdraw analytics consent to stop future measurement and remove these cookies. Withdrawal does not erase previously collected data.</p>
+<p>Google may process data outside the EEA. See <a href="https://policies.google.com/technologies/partner-sites">how Google processes partner site data</a> and <a href="https://policies.google.com/privacy/frameworks">Google’s transfer safeguards</a>. Contact us about access or deletion using the address below.</p>
 <h2>Legal basis and storage</h2>
 <p>We process data to deliver what you bought (contract), to keep the app working and secure (legitimate interest) and to comply with accounting law. Order data is kept as long as Norwegian accounting law requires. Error reports are kept for at most 90 days.</p>
 <h2>Your rights</h2>
 <p>You can ask to see, correct or delete your data, or object to how we use it. Email <a href="mailto:post@getnordiclinks.com">post@getnordiclinks.com</a>. You can also complain to the Norwegian Data Protection Authority (Datatilsynet, <a href="https://www.datatilsynet.no/">datatilsynet.no</a>).</p>
 <h2>Changes</h2>
+<p><strong>14 December 2026 (version 1.2)</strong> Added optional website analytics and consent controls.</p>
 <p>We'll update this page if anything changes, and note the date at the top.</p>
 <p><strong>1 December 2026 (version 1.1):</strong> added that Sentry may store an approximate location (country, region, city) derived from the connection when an error report is sent.</p>
   </article>
@@ -248,5 +261,14 @@ Contact: <a href="mailto:post@getnordiclinks.com">post@getnordiclinks.com</a></p
     <span>Independent product. Not affiliated with or endorsed by GSPro.</span>
   </div>
 </footer>
+<div id="nl-privacy" hidden>
+<div id="nl-bar"><button id="nl-settings" aria-controls="nl-choice">Cookie settings</button><button id="nl-revoke" hidden>Withdraw analytics consent</button></div>
+<aside id="nl-choice" hidden aria-label="Optional analytics">
+<button id="nl-close" aria-label="Close cookie settings">×</button>
+<strong>Optional analytics</strong>
+<p>May Nordic Links use Google Analytics cookies to measure visits, referral sources, video plays and purchase or download clicks? Google receives browser and usage data. No ads. Change your choice in Cookie settings below. <a href="/privacy#website">Privacy details</a></p>
+<div><button id="nl-no">Decline</button><button id="nl-yes">Accept</button></div>
+</aside></div>
+<script src="/nl-analytics.js" defer></script>
 </body>
 </html>

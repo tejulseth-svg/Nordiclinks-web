@@ -7,9 +7,6 @@
 <meta name="description" content="Nordic Links terms of use and license: what you get when you buy, updates, third-party software, privacy, refunds and liability.">
 <link rel="canonical" href="https://getnordiclinks.com/terms">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500;125,700;125,800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
 /* Nordic Links: slate ground, mint accent, expanded Archivo display over Manrope, contour lines */
 :root{
@@ -192,6 +189,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .legal strong{color:var(--text)}
 .legal a{color:var(--mint)}.legal a:hover{color:var(--mint-hi)}
 </style>
+<style>
+#nl-privacy [hidden],#nl-privacy[hidden]{display:none!important}
+#nl-privacy{font:15px/1.45 "Segoe UI",Arial,sans-serif;color:#f3f7fa}
+#nl-bar{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:14px 8px 24px}
+#nl-privacy button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-decoration:underline;min-height:40px}
+#nl-choice{position:fixed;bottom:14px;left:14px;width:min(430px,calc(100% - 28px));padding:20px;z-index:1000;background:#10171b;border:1px solid #405250;border-radius:16px;box-shadow:0 8px 36px #0008;max-height:65vh;overflow:auto;box-sizing:border-box}
+#nl-choice strong{font-size:18px}#nl-choice p{color:#d1dadf;font-size:14px;line-height:1.5;margin:10px 0 16px}#nl-choice a{color:#78ffb4;text-decoration:underline}
+#nl-choice>div{display:flex;gap:12px}#nl-choice>div button{flex:1;border:1px solid #56ed9d;color:#70ffae;text-decoration:none;border-radius:24px;font-weight:600;min-height:44px}
+#nl-choice>div button:hover{background:#163b2e}#nl-privacy #nl-close{position:absolute;top:7px;right:7px;width:42px;font-size:24px;text-decoration:none}
+@media(max-width:600px){#nl-choice{padding:15px}#nl-choice p{font-size:13px}}
+</style>
 </head>
 <body>
 <header>
@@ -235,5 +243,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <span>Independent product. Not affiliated with or endorsed by GSPro.</span>
   </div>
 </footer>
+<div id="nl-privacy" hidden>
+<div id="nl-bar"><button id="nl-settings" aria-controls="nl-choice">Cookie settings</button><button id="nl-revoke" hidden>Withdraw analytics consent</button></div>
+<aside id="nl-choice" hidden aria-label="Optional analytics">
+<button id="nl-close" aria-label="Close cookie settings">×</button>
+<strong>Optional analytics</strong>
+<p>May Nordic Links use Google Analytics cookies to measure visits, referral sources, video plays and purchase or download clicks? Google receives browser and usage data. No ads. Change your choice in Cookie settings below. <a href="/privacy#website">Privacy details</a></p>
+<div><button id="nl-no">Decline</button><button id="nl-yes">Accept</button></div>
+</aside></div>
+<script src="/nl-analytics.js" defer></script>
 </body>
 </html>

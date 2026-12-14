@@ -261,6 +261,17 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
 @media(max-width:540px){.player .tabs time{display:none}.player .tabs button{padding:9px 6px;font-size:13px}.player .tabs button:last-child{justify-content:center}.card.price .amount{font-size:42px}.card.price small{font-size:15px}.card.price .btn{font-size:14px;padding:14px 18px}header .logo img{width:138px}.calc .r.total span{font-size:14px}.perks .wrap{font-size:12px}.actions .btn,.actions .film{min-height:48px}}
 @media(max-width:390px){header .bar .btn{display:none}header #menu{margin-left:auto}}
  #reviewList .review-grid{display:block;margin-bottom:52px}#reviewList .review{margin:0;padding:clamp(22px,4vw,52px);background:linear-gradient(115deg,#10211b,#101519);border:1px solid #294a39;border-radius:18px}#reviewList blockquote{font:500 clamp(21px,2.3vw,33px)/1.4 Segoe UI,sans-serif;max-width:50ch;letter-spacing:-.025em;margin:17px 0;color:white}#reviewList .stars{font-size:22px;color:var(--mint);letter-spacing:4px}#reviewList figcaption{color:var(--mint);font-size:17px}#reviewList figcaption:before{content:"— "} </style>
+<style>
+#nl-privacy [hidden],#nl-privacy[hidden]{display:none!important}
+#nl-privacy{font:15px/1.45 "Segoe UI",Arial,sans-serif;color:#f3f7fa}
+#nl-bar{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:14px 8px 24px}
+#nl-privacy button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-decoration:underline;min-height:40px}
+#nl-choice{position:fixed;bottom:14px;left:14px;width:min(430px,calc(100% - 28px));padding:20px;z-index:1000;background:#10171b;border:1px solid #405250;border-radius:16px;box-shadow:0 8px 36px #0008;max-height:65vh;overflow:auto;box-sizing:border-box}
+#nl-choice strong{font-size:18px}#nl-choice p{color:#d1dadf;font-size:14px;line-height:1.5;margin:10px 0 16px}#nl-choice a{color:#78ffb4;text-decoration:underline}
+#nl-choice>div{display:flex;gap:12px}#nl-choice>div button{flex:1;border:1px solid #56ed9d;color:#70ffae;text-decoration:none;border-radius:24px;font-weight:600;min-height:44px}
+#nl-choice>div button:hover{background:#163b2e}#nl-privacy #nl-close{position:absolute;top:7px;right:7px;width:42px;font-size:24px;text-decoration:none}
+@media(max-width:600px){#nl-choice{padding:15px}#nl-choice p{font-size:13px}}
+</style>
 </head>
 <body>
 
@@ -450,6 +461,15 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
     <span>Independent product. Not affiliated with or endorsed by GSPro.</span>
   </div>
 </footer>
+<div id="nl-privacy" hidden>
+<div id="nl-bar"><button id="nl-settings" aria-controls="nl-choice">Cookie settings</button><button id="nl-revoke" hidden>Withdraw analytics consent</button></div>
+<aside id="nl-choice" hidden aria-label="Optional analytics">
+<button id="nl-close" aria-label="Close cookie settings">×</button>
+<strong>Optional analytics</strong>
+<p>May Nordic Links use Google Analytics cookies to measure visits, referral sources, video plays and purchase or download clicks? Google receives browser and usage data. No ads. Change your choice in Cookie settings below. <a href="/privacy#website">Privacy details</a></p>
+<div><button id="nl-no">Decline</button><button id="nl-yes">Accept</button></div>
+</aside></div>
+<script src="/nl-analytics.js" defer></script>
 
 <script>
 // Skjema-tjeneste av (Formspree-kontoen ble sperret 14.11.26). Anmeldelser sendes som e-post til post@.
