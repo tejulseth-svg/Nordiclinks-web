@@ -216,7 +216,7 @@ header .logo img{width:clamp(142px,14vw,188px);height:auto;display:block}header 
 @media(max-width:900px){.player,.price-grid{grid-template-columns:1fr;gap:18px}.now{display:block;padding-bottom:0}.player .tabs{grid-template-columns:1fr 1fr;gap:6px}.player .tabs button{padding:10px;font-size:14px}.now p{margin-top:6px}.player .tabs button:last-child{grid-column:1/-1}.extra{padding-top:14px}#demo{padding-bottom:32px!important}.calc{padding:18px}.calc .r{font-size:15px}.calc .r.total b{font-size:21px}#reviewForm{padding:16px}.sec-head{margin-bottom:24px}header .bar .btn{padding:8px 10px}}
 @media(max-width:540px){.player .tabs time{display:none}.player .tabs button{padding:9px 6px;font-size:13px}.player .tabs button:last-child{justify-content:center}.card.price .amount{font-size:42px}.card.price small{font-size:15px}.card.price .btn{font-size:14px;padding:14px 18px}header .logo img{width:138px}.calc .r.total span{font-size:14px}.perks .wrap{font-size:12px}.actions .btn,.actions .film{min-height:48px}}
 @media(max-width:390px){header .bar .btn{display:none}header #menu{margin-left:auto}}
-</style>
+ #reviewList .review-grid{display:block;margin-bottom:52px}#reviewList .review{margin:0;padding:clamp(22px,4vw,52px);background:linear-gradient(115deg,#10211b,#101519);border:1px solid #294a39;border-radius:18px}#reviewList blockquote{font:500 clamp(21px,2.3vw,33px)/1.4 Segoe UI,sans-serif;max-width:50ch;letter-spacing:-.025em;margin:17px 0;color:white}#reviewList .stars{font-size:22px;color:var(--mint);letter-spacing:4px}#reviewList figcaption{color:var(--mint);font-size:17px}#reviewList figcaption:before{content:"— "} </style>
 </head>
 <body>
 
@@ -448,7 +448,7 @@ function wireForm(formId, statusId, okText) {
 wireForm("reviewForm", "reviewStatus", "Thanks for your review! We read it before it is published.");
 
 // Godkjente anmeldelser. Legg inn ekte anmeldelser her: {name:"Navn", where:"Land / launch monitor", rating:5, text:"..."}
-const REVIEWS = [];
+const REVIEWS = [{"name":"Damon","rating":4,"text":"Great addition to Gspro.  Now I don't have to use keyboard or control box every shot!  Highly recommend"}];
 if (REVIEWS.length) {
   const grid = document.getElementById("reviewGrid");
   for (const r of REVIEWS) {
